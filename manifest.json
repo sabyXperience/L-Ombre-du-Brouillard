@@ -1,0 +1,22 @@
+{
+  "id": "ravenscourt-1901",
+  "version": "1.3.0",
+  "title": "L'Ombre du Brouillard — Ravenscourt 1901",
+  "description": "Ravenscourt, 1901. Une enquête glaçante dans le brouillard londonien.",
+  "entry": "index.html",
+  "thumbnail": "cover-ravenscourt.jpg",
+  "language": "fr",
+  "difficulty": "intermediaire",
+  "duration": 60,
+  "price": 5.99,
+  "authors": [
+    "GRASON Sabrina"
+  ],
+  "locales": [
+    "fr",
+    "es",
+    "en",
+    "de",
+    "it"
+  ]
+}
